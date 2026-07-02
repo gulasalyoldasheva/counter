@@ -1,0 +1,23 @@
+body{
+    background-color: powderblue;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+}
+button{
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    color: white;
+}
+#decrement{
+    background-color: crimson;
+}
+#reset{
+    background-color: blue;
+}
+#increment{
+    background-color: green;
+}
+#count{
+    font-size: 48px;
+}
